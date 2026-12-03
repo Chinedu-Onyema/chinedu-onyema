@@ -2,7 +2,7 @@
 
 <h1>Hello, I am Chinedu Onyema Oremus 👋</h1>
 
-<h3>Cloud &amp; DevOps Engineer | AWS Certified | Trainer &amp; Mentor</h3>
+<h3>Cloud DevOps  &amp; Security Engineer | AWS Certified | Trainer &amp; Mentor</h3>
 
 </div>
 
