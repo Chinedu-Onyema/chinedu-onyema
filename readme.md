@@ -47,7 +47,7 @@ I also like to travel, try new opportunities beyond my comfort zone, meet new pe
   </tr>
   <tr>
     <td valign="top"><b>SECURITY:</b></td>
-    <td>Secrets Manager, Parameter store, HashiCorp Vault, IAM Policy Assignment, KMS for encryption, OWASP, SAST, DAST, SCA</td>
+    <td>Secrets Manager, Parameter store, HashiCorp Vault, IAM Policy Assignment, KMS for encryption, OWASP Threat Dragon, SAST, DAST, SCA</td>
   </tr>
   <tr>
     <td valign="top"><b>CONTAINERIZATION &amp; ORCHESTRATION:</b></td>
@@ -59,7 +59,7 @@ I also like to travel, try new opportunities beyond my comfort zone, meet new pe
   </tr>
   <tr>
     <td valign="top"><b>OBSERVABILITY:</b></td>
-    <td>Prometheus, Grafana, Alert Manager, EFK Stack (Elasticsearch, Fluentbit, Kibana), ELK Stack (Elasticsearch, Logstash, Kibana), Jaeger, OpenTelemetry, OpenSearch, AWS X-Ray</td>
+    <td>Amazon CloudWatch, Prometheus, Grafana, Alert Manager, EFK Stack (Elasticsearch, Fluentbit, Kibana), ELK Stack (Elasticsearch, Logstash, Kibana), Jaeger, OpenTelemetry, OpenSearch, AWS X-Ray</td>
   </tr>
   <tr>
     <td valign="top"><b>PROGRAMMING &amp; SCRIPTING:</b></td>
