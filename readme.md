@@ -59,7 +59,7 @@ I also like to travel, try new opportunities beyond my comfort zone, meet new pe
   </tr>
   <tr>
     <td valign="top"><b>OBSERVABILITY:</b></td>
-    <td>Amazon CloudWatch, Prometheus, Grafana, Alert Manager, EFK Stack (Elasticsearch, Fluentbit, Kibana), ELK Stack (Elasticsearch, Logstash, Kibana), Jaeger, OpenTelemetry, OpenSearch, AWS X-Ray</td>
+    <td>Amazon CloudWatch, Prometheus, Grafana, Alert Manager, EFK Stack (Elasticsearch, Fluentbit, Kibana), ELK Stack (Elasticsearch, Logstash, Kibana), Jaeger, OpenTelemetry, OpenSearch, AWS X-Ray, Dynatrace</td>
   </tr>
   <tr>
     <td valign="top"><b>PROGRAMMING &amp; SCRIPTING:</b></td>
