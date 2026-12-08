@@ -55,7 +55,7 @@ I also like to travel, try new opportunities beyond my comfort zone, meet new pe
   </tr>
   <tr>
     <td valign="top"><b>CI/CD &amp; AUTOMATION:</b></td>
-    <td>GitHub Actions, GitOps Workflows, AWS Codepipeline (codecommit, Codebuild, codedeploy).</td>
+    <td>GitHub Actions, GitOps Workflows, AWS Codepipeline (CodeCommit, Codebuild, CodeDeploy).</td>
   </tr>
   <tr>
     <td valign="top"><b>OBSERVABILITY:</b></td>
